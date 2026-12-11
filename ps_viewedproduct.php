@@ -268,15 +268,10 @@ class Ps_Viewedproduct extends Module implements WidgetInterface
                 $rawProducts[] = ['id_product' => $productId];
             }
 
-            // Assemble & present in bulk or separately, depending on core version
-            $assembleInBulk = method_exists($assembler, 'assembleProducts');
-            if ($assembleInBulk) {
-                $rawProducts = $assembler->assembleProducts($rawProducts);
-            }
-            foreach ($rawProducts as $rawProduct) {
+            foreach ($assembler->assembleProducts($rawProducts) as $rawProduct) {
                 $products_for_template[] = $presenter->present(
                     $presentationSettings,
-                    ($assembleInBulk ? $rawProduct : $assembler->assembleProduct($rawProduct)),
+                    $rawProduct,
                     $this->context->language
                 );
             }
