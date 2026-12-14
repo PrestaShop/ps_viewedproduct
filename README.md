@@ -6,7 +6,7 @@ Display a kind of showcase on your product pages with recently viewed products.
 
 ## Compatibility
 
-PrestaShop: `8.1.0` or later
+PrestaShop: `8.2.0` or later
 
 ## Multistore compatibility
 
