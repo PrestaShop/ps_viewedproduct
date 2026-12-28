@@ -47,7 +47,7 @@ class Ps_Viewedproduct extends Module implements WidgetInterface
         $this->need_instance = 0;
 
         $this->ps_versions_compliancy = [
-            'min' => '8.1.0',
+            'min' => '8.2.0',
             'max' => _PS_VERSION_,
         ];
 
